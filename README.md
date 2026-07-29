@@ -1,23 +1,16 @@
-# Basic Routing Project
+# React + Vite
 
-A React application demonstrating client-side routing using React Router DOM. This project includes multiple pages connected through a reusable navigation bar without full page reloads.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-<img width="3398" height="2110" alt="Screen Recording 2026-07-29 at 5 29 35 PM" src="https://github.com/user-attachments/assets/ba5fdbe3-4fbd-4b84-a357-6a52fbd52d2e" />
+Currently, two official plugins are available:
 
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Tech Stack
-- React
-- React Router DOM
-- Vite
-- CSS
+## React Compiler
 
-## Features
-- Client-side routing
-- Reusable navigation bar
-- Home, About, Contact, and Product pages
-- Component-based structure
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Learning Objectives
-- Understand React Router DOM
-- Implement client-side navigation
-- Organize applications using reusable components
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
